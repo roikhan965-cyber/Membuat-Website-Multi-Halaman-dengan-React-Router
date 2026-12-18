@@ -9,7 +9,7 @@ import "./App.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/Membuat-Website-Multi-Halaman-dengan-React-Router">
       <App />
     </BrowserRouter>
   </React.StrictMode>
