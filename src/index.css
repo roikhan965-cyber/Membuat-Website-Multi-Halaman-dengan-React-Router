@@ -1,0 +1,80 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   HTML
+========================= */
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+  font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+  background: #f4f7f5;
+  color: #12292b;
+  min-width: 320px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #f5c451;
+  color: #0d3b3b;
+}
+
+/* =========================
+   ROOT REACT
+========================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* =========================
+   LINK
+========================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* =========================
+   MEDIA
+========================= */
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
